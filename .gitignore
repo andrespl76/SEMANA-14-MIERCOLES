@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+db.sqlite3
+/media/
+/staticfiles/
+
+# Docker
+.env
+
+# VS Code
+.vscode/
